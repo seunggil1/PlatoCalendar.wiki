@@ -1,1 +1,1 @@
-Welcome to the PlatoCalendar wiki!
+PlatoCalendar 개발 관련 정보 정리 위키
